@@ -7,6 +7,6 @@ const ProductsPage = () => {
     <Button>Fws</Button>
     </div>
     )
-}
+} 
  
 export default ProductsPage;
